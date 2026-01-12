@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Object Detector</string>
+    <string name="capture_photo">Zrób zdjęcie</string>
+    <string name="save_and_generate_qr">Zapisz do JSON i wygeneruj QR</string>
+    <string name="clear_list">Wyczyść listę</string>
+    <string name="no_objects_detected">Nie wykryto żadnych obiektów.\nZrób zdjęcie, aby rozpocząć.</string>
+    <string name="qr_code_description">Kod QR z linkiem do listy obiektów</string>
+</resources>
